@@ -14,8 +14,9 @@ placeholder = "`<redacted>`"
 allow = [
   "rcmcooperative.com",
   "github.com/rcmcooperative",
-  "zenodo.org/records",
+  "zenodo",
   "markdownguide.org",
+  "doi.org",
 ]
 
 # URLs flagged even if an allow rule would match (regular expressions, case-insensitive).
