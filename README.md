@@ -1,6 +1,6 @@
 # RCM Cooperative Monthly Meetups!
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-9-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-10-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 
@@ -87,6 +87,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/eirini-zormpa"><img src="https://avatars.githubusercontent.com/u/30151074?v=4&size=100" width="100px" height="100px" alt="Eirini Zormpa"/><br /><sub><b>Eirini Zormpa</b></sub></a><br /><a href="#talk-eirini-zormpa" title="Talks">📢</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/Preshh0"><img src="https://avatars.githubusercontent.com/u/42142405?v=4&size=100" width="100px" height="100px" alt="Precious Onyewuchi"/><br /><sub><b>Precious Onyewuchi</b></sub></a><br /><a href="#talk-Preshh0" title="Talks">📢</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/lwheeler-imperial"><img src="https://avatars.githubusercontent.com/u/285995789?v=4&size=100" width="100px" height="100px" alt="lwheeler-imperial"/><br /><sub><b>lwheeler-imperial</b></sub></a><br /><a href="#talk-lwheeler-imperial" title="Talks">📢</a></td>
     </tr>
   </tbody>
 </table>
